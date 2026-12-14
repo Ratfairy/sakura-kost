@@ -44,15 +44,15 @@ function App() {
 
         <div className="status-container">
 
-          {/* <div className="status-card available">
+          <div className="status-card available">
             <p>2</p>
             <span>Available</span>
-          </div> */}
+          </div> 
 
-          <div className="status-card occupied">
+          {/* <div className="status-card occupied">
             <p>Penuh !!!</p>
             <span>Not Available</span>
-          </div>
+          </div> */}
 
         </div>
       </section>
